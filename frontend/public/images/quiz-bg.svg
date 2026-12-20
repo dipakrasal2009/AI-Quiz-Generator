@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="quizBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060912" />
+      <stop offset="100%" stop-color="#0a0f1d" />
+    </linearGradient>
+    <radialGradient id="softTop" cx="50%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#060912" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="softCorner" cx="92%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#060912" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotMatrix" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.18" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#quizBase)" />
+  <rect width="1600" height="900" fill="url(#dotMatrix)" />
+  <rect width="1600" height="900" fill="url(#softTop)" />
+  <rect width="1600" height="900" fill="url(#softCorner)" />
+</svg>
